@@ -73,7 +73,7 @@ export const RESUME_DATA = {
       minor: "Philosophy Minor",
       start: "2023",
       end: "Present",
-      badges: ["Data Structures","Algorithms", "Database Systems", "Artificial Intelligence", "Machine Learning", "Object-Oriented Programming","Software Engineering", "Systems Programming", "Parallel Computing", "Computer Vision", "Machine Organization & Assembly Language","Automata Theory", "Logic for Programming", "Calculus I - III","Statistical Methods", "Discrete Mathematics", "Japanese I"
+      badges: ["Data Structures","Algorithms", "Database Systems", "Artificial Intelligence", "Machine Learning", "Data Mining", "Software Engineering", "DevOps & Software Engineering", "Senior Design I", "Systems Programming", "Parallel Computing", "Computer Vision", "Computer Graphics","Machine Organization & Assembly Language","Automata Theory", "Logic for Programming", "Calculus I - III","Statistical Methods", "Discrete Mathematics", "Japanese I"
       ],
     },
   ],
@@ -119,6 +119,7 @@ export const RESUME_DATA = {
     "Node.js",
     "HTML/CSS",
     "OpenCV",
+    "Blender",
     "Pandas",
     "NumPy",
     "Matplotlib",
@@ -171,22 +172,6 @@ export const RESUME_DATA = {
       },
     },
     {
-      title: "hands-off",
-      techStack: [
-        "Python",
-        "OpenCV",
-        "MediaPipe",
-        "NumPy",
-        "AppleScript",
-      ],
-      description:
-        "A webcam-based hand-gesture controller for macOS. Tracks hand landmarks with MediaPipe and maps swipes and poses to system actions like switching desktops, opening Mission Control, controlling music playback, and taking screenshots.",
-      logo: EvercastLogo,
-      link: {
-        href: "https://github.com/rkdhruv/hands-off",
-      },
-    },
-    {
       title: "UDelaWhere??",
       techStack: [
         "TypeScript",
@@ -203,8 +188,25 @@ export const RESUME_DATA = {
       link: {
         href: "https://github.com/rkdhruv/udelawhere",
       },
-    },{
-      title: "Orb",
+    },
+    {
+      title: "hands-off",
+      techStack: [
+        "Python",
+        "OpenCV",
+        "MediaPipe",
+        "NumPy",
+        "AppleScript",
+      ],
+      description:
+        "A webcam-based hand-gesture controller for macOS. Tracks hand landmarks with MediaPipe and maps swipes and poses to system actions like switching desktops, opening Mission Control, controlling music playback, and taking screenshots.",
+      logo: EvercastLogo,
+      link: {
+        href: "https://github.com/rkdhruv/hands-off",
+      },
+    },
+    {
+      title: "orb",
       techStack: [
         "Swift",
         "SwiftUI",
@@ -218,7 +220,23 @@ export const RESUME_DATA = {
       link: {
         href: "https://github.com/marcosdiazvazquez/orb",
       },
-    },{
+    },
+    {
+      title: "InsightBites",
+      techStack: [
+        "TypeScript",
+        "React",
+        "Tailwind CSS",
+        "DE Open Data",
+      ],
+      description:
+        "Bringing clarity to restaurant safety—InsightBites visualizes Delaware health inspections with an interactive, easy-to-use interface that helps users make informed dining choices.",
+      logo: EvercastLogo,
+      link: {
+        href: "https://github.com/marcosdiazvazquez/InsightBites",
+      },
+    },
+    {
       title: "LilaTrack",
       techStack: [
         "JavaScript",
@@ -233,20 +251,6 @@ export const RESUME_DATA = {
       logo: EvercastLogo,
       link: {
         href: "https://www.jpmorganchase.com/careers/explore-opportunities/programs/tfsg-hackathons",
-      },
-    },{
-      title: "InsightBites",
-      techStack: [
-        "TypeScript",
-        "React",
-        "Tailwind CSS",
-        "DE Open Data",
-      ],
-      description:
-        "Bringing clarity to restaurant safety—InsightBites visualizes Delaware health inspections with an interactive, easy-to-use interface that helps users make informed dining choices.",
-      logo: EvercastLogo,
-      link: {
-        href: "https://github.com/marcosdiazvazquez/InsightBites",
       },
     },
   ] as Project[],
