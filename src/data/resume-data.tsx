@@ -43,9 +43,9 @@ export const RESUME_DATA = {
   location: "Newark, DE",
   locationLink: "https://www.google.com/maps/place/Newark,DE/",
   about:
-    "CS & uTA @ University of Delaware · AI & Robotics",
+    "CS @ University of Delaware · AI & Robotics",
   metaDescription:
-    "Marcos Diaz Vazquez — Computer Science undergraduate at the University of Delaware concentrating in Artificial Intelligence and Robotics. Undergraduate Teaching Assistant in the UD Department of Computer & Information Sciences and Technical Marketing Intern at NVIDIA (Summer 2026).",
+    "Marcos Diaz Vazquez — Computer Science undergraduate at the University of Delaware concentrating in Artificial Intelligence and Robotics. Former Technical Marketing Intern at NVIDIA (Summer 2026) and Undergraduate Teaching Assistant in the UD Department of Computer & Information Sciences (Fall 2026).",
   avatarUrl: "/images/marcosdiazvazquez.jpg",
   personalWebsiteUrl: "https://www.marcosdiazvazquez.com/",
   contact: {
@@ -84,7 +84,7 @@ export const RESUME_DATA = {
       title: "Undergraduate Teaching Assistant",
       location: "Newark, DE",
       start: "Aug 2026",
-      end: "Present",
+      end: "Dec 2026",
       description: "",
     },
     {
